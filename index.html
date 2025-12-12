@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thejus M | Cloud Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="orb orb--1" aria-hidden="true"></div>
+  <div class="orb orb--2" aria-hidden="true"></div>
+  <div class="orb orb--3" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <aside class="nav nav--side">
+    <button class="nav__toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#top">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero__profile">
+        <div class="hero__avatar-wrap">
+          <img id="avatar" class="hero__avatar" src="profile.jpeg" alt="Photo of Thejus M" loading="lazy" />
+          <span class="hero__avatar-ring"></span>
+        </div>
+        <h1 class="hero__title">Thejus M</h1>
+        <div class="hero__badge">
+          <span class="hero__dot"></span>
+          Cloud Engineer · DevOps · IaC
+        </div>
+        <p class="hero__lead">
+          Hi👋! I’m Thejus, a cloud engineer crafting secure, automated platforms. I turn business goals into cloud-native architectures and resilient delivery pipelines.
+          I translate complex requirements into AWS/GCP blueprints, IaC, and CI/CD that ship faster while staying observability-first and cost-aware. Let’s build something reliable together.
+          I specialize in designing scalable infrastructures using Kubernetes, Terraform, and modern DevOps practices, ensuring every environment is secure, automated, and production-ready. With hands-on experience across CI/CD orchestration, cloud security hardening, and GitOps-driven workflows, I help teams move from manual processes to fully codified, self-service platforms.
+          My goal is to deliver cloud solutions that are not only technically strong but also aligned with long-term organizational outcomes.
+        </p>
+        <div class="hero__cta">
+          <a class="btn primary" href="mailto:thejuskadavath@gmail.com">Let’s work together</a>
+          <a class="btn ghost" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section__header">
+        <p class="eyebrow">Skills</p>
+        <h2>Tooling I reach for every day.</h2>
+        <p class="lede">From IaC to observability, these are the platforms and practices I rely on to ship stable, secure, and automated environments.</p>
+      </div>
+      <div class="cards skills">
+        <article class="card">
+          <h3>Cloud</h3>
+          <p>AWS (EC2, VPC, EKS, Lambda, Elastic Search), GCP — multi-account landing zones, network baselines, and identity guardrails.</p>
+        </article>
+        <article class="card">
+          <h3>DevOps</h3>
+          <p>Jenkins, GitHub Actions, Terraform, CI/CD, AWS CodePipeline — delivery pipelines with policy gates, quality checks, and rollout safety.</p>
+        </article>
+        <article class="card">
+          <h3>Automation &amp; IaC</h3>
+          <p>Ansible, Puppet, Chef, Terraform, CloudFormation — fully codified infra with reusable modules and drift detection.</p>
+        </article>
+        <article class="card">
+          <h3>Containerization &amp; Orchestration</h3>
+          <p>Docker, Kubernetes, EKS, GKE, Argo, Apache Airflow — GitOps workflows, autoscaling, secure supply chain.</p>
+        </article>
+        <article class="card">
+          <h3>Monitoring &amp; Security</h3>
+          <p>CloudWatch, Prometheus, IAM, WAF — golden signals, SLOs, threat detection, and least-privilege enforcement.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section__header">
+        <p class="eyebrow">Work Experience</p>
+        <h2>Building reliable platforms in the cloud.</h2>
+        <p class="lede">I focus on uptime, repeatability, and fast feedback loops. Here’s how I’ve applied that mindset in practice.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content glass">
+            <div class="timeline__meta">
+              <h3>AWS DevOps Intern · Besant Technology</h3>
+              <span>Jan 2025 – Sep 2025</span>
+            </div>
+            <ul>
+              <li>Designed and deployed 10+ cloud application environments on AWS and GCP with 99% uptime in simulated scenarios.</li>
+              <li>Built and optimized CI/CD pipelines using Jenkins, GitHub Actions, and CodePipeline.</li>
+              <li>Implemented monitoring and logging with CloudWatch and Prometheus for environment health.</li>
+              <li>Hardened stacks with IAM least privilege and WAF policies, reducing exposure while keeping delivery velocity.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__header">
+        <p class="eyebrow">Projects</p>
+        <h2>Deployments that balance security, speed, and scalability.</h2>
+        <p class="lede">Representative work spanning secure e-commerce infra, production-grade CI/CD, and high-credibility web delivery.</p>
+      </div>
+      <div class="cards projects">
+        <article class="card">
+          <div class="card__header">
+            <h3>Secure E-Commerce Infrastructure on AWS</h3>
+            <a class="link" href="#" aria-label="GitHub link for Secure E-Commerce Infrastructure">GitHub</a>
+          </div>
+          <ul>
+            <li>Architected multi-tier VPC with EC2, RDS, IAM, WAF, and S3 security controls, reducing attack surface by 70%.</li>
+            <li>Implemented least-privilege IAM, encryption policies, and WAF rules to block OWASP attacks, reducing unauthorized traffic by 40%.</li>
+          </ul>
+          <span class="tag">AWS · VPC · WAF · RDS · S3 · IAM</span>
+        </article>
+        <article class="card">
+          <div class="card__header">
+            <h3>Embark – Civil Architecture &amp; Construction Website</h3>
+            <a class="link" href="#" aria-label="Demo link for Embark project">Demo</a>
+          </div>
+          <ul>
+            <li>Delivered a full business website with modern UI/UX principles for credibility and user experience.</li>
+            <li>Automated deployment workflows and optimized cloud hosting for speed and reliability.</li>
+          </ul>
+          <span class="tag">CI/CD · Cloud Hosting · UX</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="education">
+      <div class="section__header">
+        <p class="eyebrow">Education</p>
+        <h2>Grounded in engineering fundamentals.</h2>
+        <p class="lede">Formal training plus certification to back practical cloud delivery.</p>
+      </div>
+      <div class="cards education">
+        <article class="card">
+          <h3>Bachelor’s Degree · Rathinam Technical Campus</h3>
+          <p>2020 – 2024 · GPA: 8.2/10</p>
+        </article>
+        <article class="card">
+          <h3>Certification</h3>
+          <p>AWS Certified Solution Architect – Associate</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section__header">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s design your next resilient platform.</h2>
+        <p class="lede">Reach out for cloud architecture, DevOps consulting, or hands-on delivery.</p>
+      </div>
+      <div class="contact glass">
+        <div>
+          <h3>Email</h3>
+          <a class="link" href="mailto:thejuskadavath@gmail.com">thejuskadavath@gmail.com</a>
+        </div>
+        <div>
+          <h3>Phone</h3>
+          <a class="link" href="tel:+919847311945">+91 98473 11945</a>
+        </div>
+        <div>
+          <h3>Location</h3>
+          <p>Bengaluru, Karnataka</p>
+        </div>
+        <div class="contact__links">
+          <a class="btn ghost" href="https://github.com/Thejus07" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/thejus-m/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Thejus M · Cloud Engineer &amp; DevOps</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
