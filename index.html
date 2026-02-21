@@ -14,7 +14,6 @@
   <div class="orb orb--1" aria-hidden="true"></div>
   <div class="orb orb--2" aria-hidden="true"></div>
   <div class="orb orb--3" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
   <aside class="nav nav--side">
     <button class="nav__toggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -33,16 +32,13 @@
   <main>
     <section class="hero" id="top">
       <div class="hero__profile">
-        <div class="hero__avatar-wrap">
-          <img id="avatar" class="hero__avatar" src="profile.jpeg" alt="Photo of Thejus M" loading="lazy" />
-          <span class="hero__avatar-ring"></span>
-        </div>
-        <h1 class="hero__title">Thejus M</h1>
-        <div class="hero__badge">
-          <span class="hero__dot"></span>
-          Cloud Engineer · DevOps · IaC
-        </div>
-        <p class="hero__lead">
+        <div class="hero__content">
+          <h1 class="hero__title">Thejus M</h1>
+          <div class="hero__badge">
+            <span class="hero__dot"></span>
+            Cloud Engineer · DevOps · IaC
+          </div>
+          <p class="hero__lead">
           Hi👋! I’m Thejus, a cloud engineer crafting secure, automated platforms. I turn business goals into cloud-native architectures and resilient delivery pipelines.
           I translate complex requirements into AWS/GCP blueprints, IaC, and CI/CD that ship faster while staying observability-first and cost-aware. Let’s build something reliable together.
           I specialize in designing scalable infrastructures using Kubernetes, Terraform, and modern DevOps practices, ensuring every environment is secure, automated, and production-ready. With hands-on experience across CI/CD orchestration, cloud security hardening, and GitOps-driven workflows, I help teams move from manual processes to fully codified, self-service platforms.
@@ -51,6 +47,11 @@
         <div class="hero__cta">
           <a class="btn primary" href="mailto:thejuskadavath@gmail.com">Let’s work together</a>
           <a class="btn ghost" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+        </div>
+        <div class="hero__avatar-wrap">
+          <div class="hero__sphere" id="hero-sphere" aria-hidden="true"></div>
+          <img id="avatar" class="hero__avatar" src="profile.jpeg" alt="Photo of Thejus M" loading="lazy" />
         </div>
       </div>
     </section>

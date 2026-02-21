@@ -2,10 +2,29 @@ const navToggle = document.querySelector(".nav__toggle");
 const navLinks = document.querySelector(".nav__links");
 const yearEl = document.getElementById("year");
 const progressBar = document.querySelector(".scroll-progress");
-const cursorGlow = document.querySelector(".cursor-glow");
 const tiltCards = document.querySelectorAll(".card, .hero__card");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const avatarImg = document.getElementById("avatar");
+const heroSphere = document.getElementById("hero-sphere");
+
+// 3D sphere particles behind hero avatar
+const SPHERE_RADIUS = 150;
+const SPHERE_PARTICLE_COUNT = 300;
+const SPHERE_CLASSES = ["hero__sphere-particle--accent", "hero__sphere-particle--accent2", "hero__sphere-particle--accent3"];
+
+if (heroSphere && !prefersReducedMotion) {
+  for (let i = 0; i < SPHERE_PARTICLE_COUNT; i++) {
+    const phi = Math.acos(1 - (2 * (i + 0.5)) / SPHERE_PARTICLE_COUNT);
+    const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+    const x = SPHERE_RADIUS * Math.sin(phi) * Math.cos(theta);
+    const y = SPHERE_RADIUS * Math.sin(phi) * Math.sin(theta);
+    const z = SPHERE_RADIUS * Math.cos(phi);
+    const dot = document.createElement("div");
+    dot.className = "hero__sphere-particle " + SPHERE_CLASSES[i % SPHERE_CLASSES.length];
+    dot.style.transform = `translate3d(${x}px, ${y}px, ${z}px)`;
+    heroSphere.appendChild(dot);
+  }
+}
 
 // Toggle mobile navigation
 navToggle?.addEventListener("click", () => {
@@ -69,13 +88,6 @@ if (!prefersReducedMotion) {
     });
   });
 }
-
-// Cursor glow tracker
-document.addEventListener("pointermove", (e) => {
-  if (!cursorGlow || prefersReducedMotion) return;
-  cursorGlow.style.setProperty("--x", `${e.clientX}px`);
-  cursorGlow.style.setProperty("--y", `${e.clientY}px`);
-});
 
 // Avatar fallback if image missing
 if (avatarImg) {
